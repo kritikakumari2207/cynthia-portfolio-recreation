@@ -6,12 +6,6 @@ This project focuses on recreating the visual style, layout, animations, interac
 
 **Disclaimer:** This is a personal educational recreation inspired by the original Cynthia Ugwu website. I am not the original creator of the design, content, images, or brand.
 
-🌐 Original Website
-
-The original website can be found at:
-
-**https://cynthiaugwu.com/**
-
 ✨ Features
 
 - Modern dark portfolio design
